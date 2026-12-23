@@ -23,7 +23,9 @@
 
 <h4 align="center">I'm João Matheus.</h4>
 
-<h5 align="center">I'm a developer passionate about technology and problem-solving. <br>I like creating clean, efficient, and user-friendly applications.<br><br>I'm always challenging myself to learn more, improve my skills, and build projects that make a difference.</h5>
+<h5 align="center">🎓 Systems Analysis and Development @ FIAP · Class of 2028</h5>
+
+<h6 align="center">I'm a developer passionate about technology and problem-solving. <br>I like creating clean, efficient, and user-friendly applications.<br><br>I'm always challenging myself to learn more, improve my skills, and build projects that make a difference.</h5>
 
 ###
 
@@ -36,6 +38,12 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="29" alt="python logo"  />
   <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="29" alt="fastapi logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="29" alt="postgresql logo" />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="29" alt="docker logo" />
+  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="29" alt="react logo"  />
   <img width="12" />
   <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="29" alt="tailwindcss logo"  />
@@ -47,9 +55,6 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="29" alt="nextjs logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="29" alt="figma logo"  />
-  <img width="12" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain.svg" height="29" alt="firebase logo"  />
 </div>
 
 ###
