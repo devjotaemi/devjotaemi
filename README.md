@@ -4,13 +4,16 @@
 
 <br><br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FFD400&center=true&vCenter=true&width=650&lines=Hello+There!+I'm+Jo%C3%A3o+Matheus+%F0%9F%91%8B;Backend+Developer;Python+%7C+FastAPI+%7C+PostgreSQL;Founder+%40+Verion+Co." alt="Hello There! I'm João Matheus, Backend Developer" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Hello+There!+I'm+Jo%C3%A3o+Matheus+%F0%9F%91%8B;Backend+Developer;Python+%7C+FastAPI+%7C+PostgreSQL;Founder+%40+Verion+Co." />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=000000&center=true&vCenter=true&width=650&lines=Hello+There!+I'm+Jo%C3%A3o+Matheus+%F0%9F%91%8B;Backend+Developer;Python+%7C+FastAPI+%7C+PostgreSQL;Founder+%40+Verion+Co." alt="Hello There! I'm João Matheus, Backend Developer" />
+</picture>
 
 <br>
 
-<a href="https://www.linkedin.com/in/devjotaemi/"><img src="https://img.shields.io/badge/LinkedIn-FFD400?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
-<a href="https://www.instagram.com/jaoxzw_/"><img src="https://img.shields.io/badge/Instagram-FFD400?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
-<a href="https://itsverion.com.br"><img src="https://img.shields.io/badge/Verion_Co.-FFD400?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Verion Co." /></a>
+<a href="https://www.linkedin.com/in/devjotaemi/"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/jaoxzw_/"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://itsverion.com.br"><img src="https://img.shields.io/badge/Verion_Co.-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Verion Co." /></a>
 
 </div>
 
@@ -64,4 +67,7 @@ class JoaoMatheus:
 
 </div>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFD400&height=100&section=footer" alt="" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=FFFFFF&height=100&section=footer" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=100&section=footer" alt="" />
+</picture>
