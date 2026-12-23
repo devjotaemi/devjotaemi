@@ -1,64 +1,67 @@
-<br clear="both">
-
 <div align="center">
-  <img height="200" src="https://i.ibb.co/4nLPpJ23/Black-and-Yellow-Web-Developer-Linked-In-Banner.jpg"  />
+
+<img width="100%" src="https://i.ibb.co/4nLPpJ23/Black-and-Yellow-Web-Developer-Linked-In-Banner.jpg" alt="João Matheus banner" />
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=FFD400&center=true&vCenter=true&width=650&lines=Hello+There!+I'm+Jo%C3%A3o+Matheus+%F0%9F%91%8B;Backend+Developer;Python+%7C+FastAPI+%7C+PostgreSQL;Founder+%40+Verion+Co." alt="Hello There! I'm João Matheus, Backend Developer" />
+
+<br>
+
+<a href="https://www.linkedin.com/in/devjotaemi/"><img src="https://img.shields.io/badge/LinkedIn-FFD400?style=for-the-badge&logo=linkedin&logoColor=black" alt="LinkedIn" /></a>
+<a href="https://www.instagram.com/jaoxzw_/"><img src="https://img.shields.io/badge/Instagram-FFD400?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram" /></a>
+<a href="https://itsverion.com.br"><img src="https://img.shields.io/badge/Verion_Co.-FFD400?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Verion Co." /></a>
+
 </div>
 
-###
+## 🧑‍💻 About me
+
+```python
+class JoaoMatheus:
+    role     = "Backend Developer"
+    company  = "Founder @ Verion Co."
+    college  = "FIAP · Systems Analysis and Development · Class of 2028"
+    stack    = ["Python", "FastAPI", "PostgreSQL", "Docker"]
+    learning = ["Java", "Spring Boot"]
+
+    def motto(self):
+        return "Clean, efficient and user-friendly apps that make a difference."
+```
+
+## 🚀 Featured projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📅 Its Verksy</h3>
+      <p>Multi-tenant scheduling SaaS for salons and barbershops, with atomic booking, row level security and Mercado Pago webhooks.</p>
+      <code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🍽️ Brasitto</h3>
+      <p>Ordering and tab management system with menu, cart, delivery and pickup, Argon2 authentication and automated tests.</p>
+      <code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>SQLite</code>
+    </td>
+  </tr>
+</table>
+
+## 🛠️ Tech stack
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/devjotaemi/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="32" height="21" alt="linkedin logo"  />
-  </a>
-  <a href="https://www.instagram.com/jaoxzw_/" target="_blank">
-    <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="32" height="21" alt="instagram logo"  />
-  </a>
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,postgres,supabase,mysql,anaconda" alt="Python, FastAPI, Node.js, PostgreSQL, Supabase, MySQL, Anaconda" />
+
+**Frontend**
+
+<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,tailwind,figma" alt="JavaScript, TypeScript, React, Next.js, Tailwind CSS, Figma" />
+
+**Infra & Tools**
+
+<img src="https://skillicons.dev/icons?i=linux,docker,git,githubactions,firebase" alt="Linux, Docker, Git, GitHub Actions, Firebase" />
+<img src="./claude-code.svg" height="48" alt="Claude Code" title="Claude Code" />
+
 </div>
 
-###
-
-<br clear="both">
-
-<h2 align="center">Hello There!👋</h2>
-
-<h4 align="center">I'm João Matheus.</h4>
-
-<h5 align="center">🎓 Systems Analysis and Development @ FIAP · Class of 2028</h5>
-
-<h6 align="center">I'm a developer passionate about technology and problem-solving. <br>I like creating clean, efficient, and user-friendly applications.<br><br>I'm always challenging myself to learn more, improve my skills, and build projects that make a difference.</h5>
-
-###
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="29" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="29" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="29" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" height="29" alt="fastapi logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="29" alt="postgresql logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="29" alt="docker logo" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="29" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/tailwindcss/06B6D4" height="29" alt="tailwindcss logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/anaconda/anaconda-original.svg" height="29" alt="anaconda logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="29" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" height="29" alt="nextjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="29" alt="figma logo"  />
-</div>
-
-###
-
-<br clear="both">
-
-###
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFD400&height=100&section=footer" alt="" />
